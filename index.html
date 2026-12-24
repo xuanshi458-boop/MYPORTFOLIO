@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tiffany | Portfolio</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+      <a href="#home" class="logo">MY<span>PORTFOLIO.</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="開啟選單">
+        ☰
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#work">WORK</a>
+        <a href="#experience">EXPERIENCE</a>
+        <a href="#contact" class="contact-link">CONTACT ↗</a>
+      </div>
+    </nav>
+
+    <!-- HOME -->
+    <header class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">✳ WELCOME TO MY CREATIVE WORLD</p>
+
+        <h1>
+          HELLO,<br>
+          I'M <span class="orange-text">TIFFANY.</span>
+        </h1>
+
+        <h2 class="hero-subtitle">
+          CREATIVE THINKER & FUTURE DESIGNER
+        </h2>
+
+        <p class="hero-description">
+          I love exploring creativity, digital design
+          and visual storytelling. This is my little
+          corner of the internet where I share my
+          journey, ideas and creations.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#work" class="button button-dark">
+            EXPLORE MY WORK ↗
+          </a>
+          <a href="#about" class="text-link">
+            ABOUT ME ↓
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="photo-frame">
+          <img src="https://i.postimg.cc/Y9vQFtrW/IMG-6186.jpg" alt="Personal portrait">
+          <p class="photo-caption">A LITTLE PIECE OF ME ✳</p>
+        </div>
+
+        <div class="circle-sticker">
+          STAY<br>CURIOUS!
+        </div>
+
+        <span class="decor-star">✳</span>
+      </div>
+
+      <div class="hero-bottom">
+        <span>BASED IN TAICHUNG, TAIWAN</span>
+        <span>SCROLL TO EXPLORE ↓</span>
+        <span>EST. 2026</span>
+      </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / GET TO KNOW ME</p>
+        <h2>A LITTLE <span class="orange-text">ABOUT ME.</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-intro">
+          <span class="big-quote">“</span>
+          <h3>
+            Creativity is seeing
+            the world from
+            a different perspective.
+          </h3>
+        </div>
+
+        <div class="about-text">
+          <p>
+            Hi! I'm Tiffany, a university student
+            who loves design, creativity and exploring
+            new possibilities.
+          </p>
+
+          <p>
+            I'm interested in digital media, graphic
+            design, illustration, photography and
+            creative storytelling.
+          </p>
+
+          <p>
+            I enjoy learning new things, working
+            with different people and turning
+            interesting ideas into reality.
+          </p>
+
+          <div class="about-tags">
+            <span>CREATIVE</span>
+            <span>CURIOUS</span>
+            <span>TEAM PLAYER</span>
+            <span>ALWAYS LEARNING</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills-section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">02 / MY ABILITIES</p>
+        <h2>MY <span class="orange-text">SKILLS.</span></h2>
+        <p class="section-subtitle">
+          Things I enjoy learning and creating.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <span class="skill-number">01</span>
+          <div class="skill-icon">✳</div>
+          <h3>GRAPHIC DESIGN</h3>
+          <p>Layout · Typography · Color · Visual Design</p>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-number">02</span>
+          <div class="skill-icon">◉</div>
+          <h3>PHOTO & VIDEO</h3>
+          <p>Photography · Video Editing · Storytelling</p>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-number">03</span>
+          <div class="skill-icon">✎</div>
+          <h3>DIGITAL MEDIA</h3>
+          <p>Illustration · AI Tools · Digital Content</p>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-number">04</span>
+          <div class="skill-icon">⌘</div>
+          <h3>TEAMWORK</h3>
+          <p>Communication · Collaboration · Planning</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="section work-section" id="work">
+      <div class="section-heading">
+        <p class="eyebrow">03 / MY CREATIVE PROJECTS</p>
+        <h2>SELECTED <span class="orange-text">WORKS.</span></h2>
+        <p class="section-subtitle">
+          A collection of my ideas, experiments and creations.
+        </p>
+      </div>
+
+      <!-- FILTER BUTTONS -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">ALL</button>
+        <button class="filter-btn" data-filter="graphic">GRAPHIC</button>
+        <button class="filter-btn" data-filter="media">MEDIA</button>
+      </div>
+
+      <!-- PROJECT CARDS -->
+      <div class="portfolio-grid">
+        <article class="work-card" data-category="graphic">
+          <div class="work-image">
+            <img src="https://i.postimg.cc/W1srnGN8/IMG-8852.png" alt="平面視覺設計">
+            <div class="work-overlay">GRAPHIC DESIGN ↗</div>
+          </div>
+          <div class="work-info">
+            <span>01 / GRAPHIC DESIGN</span>
+            <h3>平面視覺設計</h3>
+            <p>設計相關課程之個人作品</p>
+          </div>
+        </article>
+
+        <article class="work-card" data-category="media">
+          <div class="work-image">
+            <img src="https://i.postimg.cc/BvHjftnN/Adobe-Express-copy-9ACB1708-46AD-463A-93BF-D358E6A3AD7F-(1).gif" alt="高塔公主">
+            <div class="work-overlay">ANIMATION ↗</div>
+          </div>
+          <div class="work-info">
+            <span>02 / ANIMATION</span>
+            <h3>高塔公主</h3>
+            <p>動畫課程個人作品</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="work-note">MORE PROJECTS COMING SOON ✳</p>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section experience-section" id="experience">
+      <div class="section-heading">
+        <p class="eyebrow">04 / MY JOURNEY</p>
+        <h2>MY <span class="orange-text">EXPERIENCE.</span></h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="timeline-date">2025 — PRESENT</span>
+          <div>
+            <h3>National Chiayi University</h3>
+            <p class="timeline-role">Dept. of E-learning Design and Management</p>
+            <p>
+              Learning digital design, media production,
+              creative thinking and new technologies.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+      <p class="eyebrow">05 / LET'S CONNECT</p>
+
+      <h2>
+        LET'S CREATE<br>
+        SOMETHING <span>GREAT.</span>
+      </h2>
+
+      <p class="contact-description">
+        I'm always open to new ideas,
+        collaborations and exciting opportunities.
+      </p>
+
+      <a href="mailto:xuanshi458@gmail.com" class="button button-light">
+        GET IN TOUCH ↗
+      </a>
+
+      <div class="contact-bottom">
+        <span>© 2026 TIFFANY</span>
+        <span>MADE WITH CURIOSITY & CREATIVITY.</span>
+        <a href="#home">BACK TO TOP ↑</a>
+      </div>
+    </section>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
